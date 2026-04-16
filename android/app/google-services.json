@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "69282535497",
+    "firebase_url": "https://flutterfirebase-95cbe-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "flutterfirebase-95cbe",
+    "storage_bucket": "flutterfirebase-95cbe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69282535497:android:feade85b37bbae00dc0798",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCynjjZ__EcNu3IRAfeWOkfGaY5qjtY6Qg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
